@@ -38,8 +38,8 @@ To run AITemplater locally, follow these steps:
 
 1. Clone the repository:
    ```
-   git clone https://github.com/mrconter1/aitemplate.git
-   cd aitemplate
+   git clone https://github.com/mrconter1/aitemplater.git
+   cd aitemplater
    ```
 
 2. Install dependencies:
